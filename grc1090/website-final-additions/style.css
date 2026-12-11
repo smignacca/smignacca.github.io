@@ -115,15 +115,13 @@ div.container {
 /* >>> IMPORTANT: you have to change the wrap of the content of your home page (index) in a div with a class home-container to make it work. If you used a div with the class container on your home, you’ll only need to change the name of the class. And you need a div with the class container and all the other pages.  */
 
 
-main {
-	padding: 1em 1em 5em;
-}
 
 img {
 	width: 100%;
 	/*Please leave this line.*/
 	display: block;
-	padding: 1em 0em 1em;
+	padding: 0;
+	padding-top: 1em;
 
 	
 }
@@ -140,6 +138,7 @@ header {
 	justify-content: space-between;
 	background: rgb(23, 26, 36);
 	padding: 1em 1em;
+	align-items: center;
 }
 
 h1 {
@@ -150,6 +149,8 @@ body {
 
 	background-color: rgb(210, 217, 224);
 	padding: 20px 20px;
+	margin: 0;
+	padding: 0;
 
 
 }
@@ -165,7 +166,7 @@ font-style: italic;
 
 h2 {
 	font-size: 3em;
-	margin: 0.3em 0.5em 0.3em;
+	margin: 0em 0.5em 0.3em;
 	font-family: "differently", sans-serif;
 font-weight: 400;
 font-style: italic;
@@ -173,7 +174,7 @@ font-style: italic;
 
 h3 {
 	font-size: 2em;
-	margin: 1em 0.5em 1em;
+	margin: 0em 0.5em 1em;
 	font-family: "cesso", sans-serif;
 	font-weight: 600;
 	font-style: normal;
@@ -209,9 +210,7 @@ ul li {
 
 main.menu ul li {
 	margin: 1em 1em 1em;
-	display: grid;
-	grid-template-columns: 1fr 1fr;
-	grid-template-rows: 1fr 1fr;
+
 }
 
 nav ul li a.active {
@@ -240,11 +239,11 @@ p.price {
 	grid-column: 2/3;
 	color: rgb(23, 26, 36);
 	text-align: right;
-	margin: 0.5em;
+	margin: 0 0.5em 0.5em;
 	font-family: "calvino", sans-serif;
 	font-weight: 400;
 	font-style: normal;
-	color: rgb(23, 26, 36);
+	
 }
 
 p.stilettos {
@@ -295,44 +294,64 @@ p.slogan {
 
 .contact-footer {
   background-color: rgb(232, 237, 240);
-  padding: 15px 15px;
+  display: flex;
+    align-items: center;
+padding: 0em 1em 0em;  
+
 }
 
 .contact-footer a {
   color: rgb(226, 204, 193);
-  padding: 15px 15px;
+   display: flex;
+    align-items: center;
+padding: 0em 1em 0em;  
+
 }
 
 .about-footer {
   background-color: rgb(232, 237, 240);
-  padding: 15px 15px;
+  display: flex;
+    align-items: center;
+padding: 0em 1em 0em;  
 }
 
 .about-footer a {
   color: rgb(226, 204, 193);
-  padding: 15px 15px;
+   display: flex;
+    align-items: center;
+padding: 0em 1em 0em;  
 }
+  
 
 .shop-footer {
   background-color: rgb(232, 237, 240);
-  padding: 15px 15px;
+ display: flex;
+    align-items: center;
+padding: 0em 1em 0em;  
 }
 
 .shop-footer a {
   color: rgb(226, 204, 193);
-  padding: 15px 15px;
+ display: flex;
+    align-items: center;
+padding: 0em 1em 0em;  
 }
 
 
 footer {
-	position: absolute;
-	bottom: 0;
+	margin-top: 0.5em;
 	width: 100%;
 	height: 3rem;
 	box-sizing: border-box;
-	padding: 0em 0em;
+	
 	background-color: rgb(210, 217, 224);
 	color: rgb(23, 26, 36);
+
+}
+
+main {
+	max-width: 70em;
+	margin: 0 auto;
 }
 
 address {
@@ -341,6 +360,7 @@ address {
 	font-style: normal;
 	color: rgb(23, 26, 36);
 	padding-left: 1em;
+	padding-bottom: 1em;
 }
 
 div.home-container address {
@@ -355,7 +375,17 @@ div.home-container address {
 	
 }
 
+main.menu ul li {
+margin: 1em 1em 1em;
+display: grid;
+grid-template-columns: 1fr 1fr;
+grid-template-rows: auto auto auto;
 
+}
+
+.contact-image {
+	margin-bottom:1em;
+}
 
 footer p {
 	margin: 1em;
@@ -371,6 +401,23 @@ footer p {
 
 
 	}
+
+	main.menu ul li img {
+grid-row: 1/2;
+grid-column: 1/3;
+}
+
+
+p.price {
+grid-row: 2/3;
+grid-column: 2/3;
+}
+
+main.menu ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
 }
 
 	div.container {
@@ -407,9 +454,10 @@ footer p {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    margin-bottom: 50px;
+    margin-bottom: 1.1em;
   }
  
+
   /* make the card flex. The default is row so change flex direction to vertical. */
   .card {
     background-color: white;
