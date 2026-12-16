@@ -148,7 +148,7 @@ h1 {
 body {
 
 	background-color: rgb(210, 217, 224);
-	padding: 20px 20px;
+	padding: 0;
 	margin: 0;
 	padding: 0;
 
@@ -197,18 +197,22 @@ a {
 	text-decoration: none;
 }
 
-main.menu h3 {
+main.menu h3,
+h3.testimonials {
     display: flex;
     align-items: center;
     gap: 1em;
 }
 
 main.menu h3::before,
-main.menu h3::after {
+main.menu h3::after,
+h3.testimonials::before,
+h3.testimonials::after {
     content: "";
     flex: 1;
     border-top: 1px solid rgb(23, 26, 36);
 }
+
 
 nav ul {
 	text-align: right;
@@ -288,15 +292,15 @@ p.stilettos {
 	a:focus {
 
   outline: none;
-  outline: #ffffff dotted 3px; 
+  outline: #ffffff dotted 0.1875em; 
 
 }
 
 
 nav ul li {
 	font-weight: bold;
-	margin-bottom: .5em;
-	margin-bottom: 20px;
+	margin-bottom: 0em;
+	margin-bottom: 1.25em;
 
 }
 
@@ -304,7 +308,7 @@ nav ul li a {
     color: rgb(80, 50, 36);
     background-color: rgb(210, 217, 224);
     padding: 0.001em 0.001em 0.001em;
-    margin-right: 20px;
+    margin-right: 1.25em;
     font-size: 1.7em;
    font-family: "differently", sans-serif;
 font-weight: 400;
@@ -374,23 +378,9 @@ padding: 0em 1em 0em;
 padding: 0em 1em 0em;  
 }
 
-.index-footer {
-  background-color: rgb(232, 237, 240);
- display: flex;
-    align-items: center;
-padding: 0em 1em 0em;  
-}
-
-.index-footer a {
-  color: rgb(226, 204, 193);
- display: flex;
-    align-items: center;
-padding: 0em 1em 0em;  
-}
 
 footer {
 	margin-top: 0.5em;
-	width: 100%;
 	height: 3rem;
 	box-sizing: border-box;
 	padding-left: 1em;
@@ -417,11 +407,11 @@ div.home-container address {
 
 	color: rgb(210, 217, 224);
 	margin: 1em 1.3em 1em;
-	font-size: 1.5;
+	font-size: 1em;
 	font-family: "cesso", sans-serif;
 	font-weight: 600;
 	font-style: normal;
-	text-shadow: 2px 2px 4px rgba(20, 20, 25, 0.8);
+	text-shadow: 0.125em 0.125em 0.25em rgba(20, 20, 25, 0.8);
 	
 }
 
@@ -439,11 +429,11 @@ grid-template-rows: auto auto auto;
 
 footer p {
 	margin: 1em;
-	color: rgb(210, 217, 224)
+	color: rgb(210, 217, 224);
 
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 37.5em) {
     main.menu ul li {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -528,7 +518,7 @@ main.menu ul {
 
   /* make the card flex. The default is row so change flex direction to vertical. */
   .card {
-    background-color: white;
+    background-color: rgb(255, 255, 255);
     display: flex;
     flex-direction: column;
     margin: 10px;
@@ -536,7 +526,7 @@ main.menu ul {
     max-width: 350px;
     border-style: solid;
     border-width: 1px;
-    border-color: gray;
+    border-color: rgb(228, 228, 228);
     position: relative;
     top: 0;
   }
@@ -560,7 +550,7 @@ main.menu ul {
   .cardh3 {
     font-size: 2rem;
     margin: 0;
-    color: rgb(210, 217, 224)
+    color: rgb(210, 217, 224);
   }
  
   .card p {
